@@ -1,0 +1,5 @@
+lab = set()
+lab.add("Carlos")
+lab.add("Ana")
+lab.discard("Carlos")
+print(lab)
